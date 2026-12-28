@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Après un décès, vos démarches</title>
+<meta name="claude:search" content="Prototype en français, pensé pour le téléphone. Un questionnaire de 12 questions au plus aide une personne en deuil à savoir quelles aides demander, à qui et avant quelle date. Il donne une liste de démarches datées, des estimations expliquées, des lettres types et des rappels d'agenda.">
+<meta name="description" content="Quoi demander, à qui, et avant quelle date, après le décès d'un proche. Site indépendant, sans compte.">
+<meta name="referrer" content="no-referrer">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="evitement" href="#contenu" id="evitement">Aller au contenu</a>
+<header class="entete">
+  <a class="marque" href="#accueil">Après un décès</a>
+  <button type="button" class="discret" id="effacer">Tout effacer</button>
+</header>
+<main id="contenu" tabindex="-1"></main>
+<p id="annonce" class="sr" role="status" aria-live="polite"></p>
+<footer class="pied">
+  <p><strong>Seuls les organismes décident de vos droits.</strong> Ce site est un prototype indépendant. Ce n’est pas un site de l’État.</p>
+  <p>Besoin d’aide ? Une maison <a href="https://www.france-services.gouv.fr/">France services</a> ou une assistante sociale (mairie, CCAS ou département) peut vous accompagner gratuitement.</p>
+  <p><a href="#regles">Règles, sources et dates de vérification</a></p>
+</footer>
+<dialog id="dialogue" aria-labelledby="dlg-titre">
+  <h2 id="dlg-titre">Tout effacer ?</h2>
+  <p>Vos réponses, vos cases cochées et vos lettres seront supprimées de cet appareil. Vous ne pourrez pas les retrouver.</p>
+  <button type="button" class="principal" id="dlg-oui">Tout effacer</button>
+  <button type="button" class="second" id="dlg-non">Garder mes réponses</button>
+</dialog>
+<section id="impression" aria-hidden="true"></section>
+<noscript><p style="padding:20px">Ce site a besoin de JavaScript. Vous pouvez aussi consulter la fiche officielle « Un proche est décédé » sur service-public.gouv.fr.</p></noscript>
+<script src="js/regles.js"></script>
+<script src="js/lettres.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
